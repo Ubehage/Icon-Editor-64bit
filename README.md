@@ -73,9 +73,5 @@ Each tool also has a letter:
 | --- | --- |
 | `build` | The finished program |
 | `src` | The source code and the program icon |
-| `tests` | A test that saves and reopens real files and compares every pixel, and tools for testing in a virtual machine |
-| `design` | The first draft of the window and the drawings of the icon |
-| `docs` | Notes about the compiler |
-| `ube` | The copy of the compiler |
 
 The PNG code, the tabs and the toolbar come from UBE, which has the MIT License.
