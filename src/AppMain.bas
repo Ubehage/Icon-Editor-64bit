@@ -2,7 +2,8 @@ Attribute VB_Name = "AppMain"
 ' The start of the program, and what all of its panes know: the open file, the tool, the colours.
 Option Explicit
 
-Public Const APP_NAME As String = "Icon Editor"
+Public Const APP_NAME As String = "Ubehage's Icon Editor"
+Public Const SETTINGS_KEY As String = "Icon Editor"      ' where GetSetting keeps the choices
 
 Public Doc As IconDoc            ' the file that is shown, or Nothing
 Public Tool As String            ' the names are those of Theme.IconOf
@@ -16,8 +17,8 @@ Public GhostOn As Boolean        ' the frame before this one shows through
 Public Sub Main()
     Tool = "pencil": BrushSize = 1
     Fore = Argb(255, 31, 79, 156): Back = Argb(255, 255, 255, 255)
-    GridOn = GetSetting(APP_NAME, "Window", "Grid", "1") <> "0"
-    PickTheme GetSetting(APP_NAME, "Window", "Dark", "0") = "1"
+    GridOn = GetSetting(SETTINGS_KEY, "Window", "Grid", "1") <> "0"
+    PickTheme GetSetting(SETTINGS_KEY, "Window", "Dark", "0") = "1"
     MainWindow.Show
     MainWindow.OpenLine Command$
 End Sub

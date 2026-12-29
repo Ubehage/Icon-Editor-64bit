@@ -1,6 +1,6 @@
-# <img src="media/icon.png" alt="" width="32" height="32"> Icon Editor
+# <img src="media/icon.png" alt="" width="32" height="32"> Ubehage's Icon Editor
 
-Icon Editor is a program for Windows and Linux for drawing and editing icons, cursors and animated cursors. It can also take icons
+Ubehage's Icon Editor is a program for Windows and Linux for drawing and editing icons, cursors and animated cursors. It can also take icons
 out of Windows programs and libraries.
 
 ![Icon Editor with its own icon open: the tools and the list of sizes on the left, the drawing in the middle, the preview and the colours on the right](media/screenshot.png)
@@ -11,7 +11,7 @@ The finished program is in this repository. It is a single file, and there is no
 - **Linux:** copy [`build/IconEditor`](build/IconEditor) (about 4 MB) to any folder, make it executable with `chmod +x IconEditor`, and
   start it with `./IconEditor`.
 
-Published versions will be on the *Releases* page.
+Published versions are on the [Releases](https://github.com/Ubehage/Icon-Editor-64bit/releases) page.
 
 ## What it can do
 

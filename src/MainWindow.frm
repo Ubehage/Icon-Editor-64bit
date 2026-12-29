@@ -1,6 +1,6 @@
 VERSION 5.00
 Begin VB.Form MainWindow
-   Caption         =   "Icon Editor"
+   Caption         =   "Ubehage's Icon Editor"
    Icon            =   "MainWindow.frx":0000
    ClientHeight    =   11700
    ClientLeft      =   600
@@ -475,7 +475,7 @@ Begin VB.Form MainWindow
    Begin VB.Menu MenuHelp
       Caption         =   "&Help"
       Begin VB.Menu HelpDo
-         Caption         =   "&About Icon Editor"
+         Caption         =   "&About Ubehage's Icon Editor"
          Index           =   0
          Tag             =   "about"
       End
@@ -1065,14 +1065,14 @@ Public Sub Do1(ByVal Key As String)
     Case "new": NewDoc: Exit Sub
     Case "open": OpenDocs: Exit Sub
     Case "exit": Unload Me: Exit Sub
-    Case "about": MsgBox APP_NAME & " 0.1" & vbCrLf & vbCrLf & "Draws icons, cursors and animated cursors." & vbCrLf & "Made with UBE.", vbInformation, APP_NAME: Exit Sub
+    Case "about": MsgBox APP_NAME & " " & App.Major & "." & App.Minor & "." & App.Revision & vbCrLf & vbCrLf & "Draws icons, cursors and animated cursors." & vbCrLf & "Made with UBE.", vbInformation, APP_NAME: Exit Sub
     Case "grid"
         GridOn = Not GridOn
-        SaveSetting APP_NAME, "Window", "Grid", IIf(GridOn, "1", "0")
+        SaveSetting SETTINGS_KEY, "Window", "Grid", IIf(GridOn, "1", "0")
         mDraw.Draw: ShowCommands: Exit Sub
     Case "dark"
         PickTheme Not IsDark
-        SaveSetting APP_NAME, "Window", "Dark", IIf(IsDark, "1", "0")
+        SaveSetting SETTINGS_KEY, "Window", "Dark", IIf(IsDark, "1", "0")
         Call Looks: Arrange: Exit Sub
     End Select
     If Left$(Key, 5) = "tool " Then PickTool Mid$(Key, 6): Exit Sub
