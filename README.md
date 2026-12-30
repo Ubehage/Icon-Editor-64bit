@@ -1,4 +1,4 @@
-# <img src="media/icon.png" alt="" width="32" height="32"> Ubehage's Icon Editor
+# <img src="media/icon.png" alt="" width="32" height="32"> Icon Editor (1.0.0)
 
 Ubehage's Icon Editor is a program for Windows and Linux for drawing and editing icons, cursors and animated cursors. It can also take icons
 out of Windows programs and libraries.
